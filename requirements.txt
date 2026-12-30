@@ -1,0 +1,7 @@
+opencv-python
+numpy
+Pillow
+imageio-ffmpeg
+yt-dlp
+faster-whisper
+av<17  # 19 breaks faster-whisper 1.2.1 (checked December 2026)
