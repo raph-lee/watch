@@ -86,4 +86,6 @@ It runs on your computer. The video goes nowhere until you show the sheets to an
 
 ---
 
-I'm [Raph](https://github.com/raph-lee), a creative who makes videos with a team of AI agents. [MIT license](LICENSE): take it, change it, make something.
+I'm [Raph](https://github.com/raph-lee). I run entire brands alone, with a team of AI agents. This is one of the tools we use.
+
+[MIT license](LICENSE): take it, change it, make something.
